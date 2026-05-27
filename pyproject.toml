@@ -1,0 +1,41 @@
+[project]
+name = "projeto-infnet-pln"
+version = "0.1.0"
+description = "Projeto final de PLN - análise de reviews B2W-Reviews01"
+requires-python = ">=3.10"
+dependencies = [
+    "nltk>=3.9",
+    "spacy>=3.7",
+    "scikit-learn>=1.4",
+    "gensim>=4.3",
+    "pandas>=2.2",
+    "numpy>=1.26,<2.0",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "networkx>=3.2",
+    "wordcloud>=1.9",
+    "pyvis>=0.3",
+    "requests>=2.31",
+    "jupyter>=1.0",
+    "ipykernel>=6.29",
+    "tqdm>=4.66",
+    "python-Levenshtein>=0.25",
+    "transformers>=4.40",
+    "torch==2.6.0+cu118",
+    "pt-core-news-lg @ https://github.com/explosion/spacy-models/releases/download/pt_core_news_lg-3.8.0/pt_core_news_lg-3.8.0-py3-none-any.whl",
+    "accelerate>=0.30",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu118" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
+explicit = true
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
